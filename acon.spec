@@ -5,7 +5,7 @@
 Summary:	Arabic support for linuxconsole
 Name:		acon
 Version:	1.0.5
-Release:	21
+Release:	22
 License:	GPLv2+
 Group:		System/Internationalization
 Source:		http://members.tripod.com/ahmedahamid/arabic/acon-%{version}.tar.bz2
@@ -29,8 +29,8 @@ in the word.
 %prep
 %setup -q -n %{name} -a2
 
-%patch0 -p1 -b .mdkpatch
-%patch1 -p0 -b .str
+%patch 0 -p1 -b .mdkpatch
+%patch 1 -p0 -b .str
 
 %build
 %serverbuild
